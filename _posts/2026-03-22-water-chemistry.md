@@ -21,7 +21,7 @@ Figure 1: Total Hardness vs Alkalinity: Target values, by Coffee ad Astra. Grey 
 
 Several interesting takeaways:
 * Boston's tap water produces weak, sour, and sharp coffee (bottom left)
-* Los Angeles' tap water is notoriously hard (right side)
+* Los Angeles' tap water is notoriously hard (medium hardness but highly alkaline)
 * "Most naturally occurring water will fall near [the 1:1 line] because of how water acquires its minerals by dissolving limestone."
 * Third Wave Water (TWW) classic and espresso profiles achieves a relatively hard profile
 
@@ -30,20 +30,30 @@ The circled regions indicate the ranges recommended by:
 * Colonna-Dashwood & Hendon (2015) [Water for Coffee](https://www.amazon.ca/Water-Coffee-Science-Story-Manual/dp/1782806083) book
 * Specialty Coffee Association of Europe (SCAE)
 
-You can find the water properties of your city on [Barista Bench](https://baristabench.com/data/espresso-water-map), which pulls water chemistry data from public utilities.
+You can find the water properties of your city on [Barista Bench](https://baristabench.com/data/espresso-water-map), which pulls water chemistry data from public utilities. You can ignore pH in the tables, since they have no practical effect on the brew.
 
 To "fix" the water issue, we need to adjust our water composition to be within these regions.
 
 ## Brief Chemistry Overview
+
+### General Hardness
 Total hardness in Figure 1 is synonymous with General Hardness (GH), which measures the amount of dissolved calcium ($$Ca^{2+}$$) and magnesium ($$Mg^{2+}$$) ions. These ions help pull out aromatic compounds during the extraction process.
 * Magnesium is more "aggressive" at pulling out organic acids and fruity esters
 * Calcium helps extract heavy oils and tactile components
 * A higher GH helps with extracting more flavor out of the coffee
 * If GH is too high, you can over-extract the coffee, hence there are specific recommendations of GH level for different roast levels.
 
+### Alkalinity
 Alkalinity and Carbonate Hardness (KH) are synonymous in this context. While Alkalinity measures all buffers (borates, phosphates, etc), city water's alkalinity comes mostly from bicarbonates. KH acts as a buffer:
 * If KH is too high, it will soak up the bright, aromatic acids, resulting in a flat, dull cup.
 * If KH is too low, the high acidity from coffee will taste metallic or sour.
+
+### pH
+pH and alkalinity are two distinct measures, and pH has no practical effect on the brew. This can be confusing at first, since in chemistry class, we learn to associate high alkalinity with high pH.
+
+Alkalinity is defined by water's ability to neutralize acids and *resist changes in pH*, and is almost entirely determined by the concentration of carbonates $$CO^{2-}_{3}$$ and bicarbonates $$HCO^{-}_{3}$$ in solution. If the water has high buffer (KH), the aromatic acids gets neutralized without affecting pH.
+
+On the other hand, pH is determined by the amount of free $$H^{+}$$ or $$OH^{-}$$ ions in solution. If the water has no buffer and high pH, acids from the extraction quickly neutralizes the pH, and remaining free acids remain as tasty aromatic acids to contribute to the flavor. Hence we can safely ignore pH values for the purpose of brewing beverages.
 
 ## Recipes
 You can find many recipes referenced in the figure above in the [Coffee ad Astra Blog](https://coffeeadastra.com/2018/12/16/water-for-coffee-extraction/). But I don't want to go through the hassle of buying distilled water. Mineral packs present an additional cost. Furthermore, many sources that talk about coffee water focus on calcium and magnesium. Natural mineral waters ought to have other minerals in them that affect the taste of coffee.
