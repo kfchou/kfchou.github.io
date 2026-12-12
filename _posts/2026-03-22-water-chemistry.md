@@ -8,11 +8,11 @@ pinned: true
 TL;DR: Boston's tap water is terrible for making high quality coffee (wrt aroma and taste). No need to start at zero with deionized water -- spike your water to get better results. In these notes, I aim to derive a recipe for optimizing my flat whites using Boston's (filtered) tap water.
 
 ## Introduction
-Coca Cola famously re-mineralizes distilled water in their plants across the world, to ensure their products have a consistent flavor throughout the world.
+To ensure their products have a consistent flavor world-wide, Coca Cola famously re-mineralizes distilled water in their plants across the world.
 
 It's the same for coffee. The chemistry behind water is complex, and still not fully understood. Colonna-Dashwood & Hendon's [Water for Coffee](https://www.amazon.ca/Water-Coffee-Science-Story-Manual/dp/1782806083) (2015) takes a deep dive into this topic. To make this more approachable, [Third Wave Water](https://thirdwavewater.com/) has built a whole business to help you achieve a desired mineral composition specifically for various types of coffee -- simply add their mineral packs to distilled water.
 
-Various recipes will talk about adjusting the total hardness (ppm $$CaCO_3$$) and alkalinity (ppm $$CaCO_3$$) by focusing on the content of calcium and magnesium. The [Coffee ad Astra Blog](https://coffeeadastra.com/2018/12/16/water-for-coffee-extraction/) summarized this well into a beautiful figure:
+Various recipes talk about adjusting the total hardness (ppm $$CaCO_3$$) and alkalinity (ppm $$CaCO_3$$) by focusing on the content of calcium and magnesium. The [Coffee ad Astra Blog](https://coffeeadastra.com/2018/12/16/water-for-coffee-extraction/) summarized this well into a beautiful figure:
 
 ![GH vs KH](/assets/2026-03-22/water-chemistry.png)
 
@@ -21,6 +21,7 @@ Figure 1: Total Hardness vs Alkalinity: Target values, by Coffee ad Astra. Grey 
 
 Several interesting takeaways:
 * Boston's tap water produces weak, sour, and sharp coffee (bottom left)
+* Los Angeles' tap water is notoriously hard (right side)
 * "Most naturally occurring water will fall near [the 1:1 line] because of how water acquires its minerals by dissolving limestone."
 * Third Wave Water (TWW) classic and espresso profiles achieves a relatively hard profile
 
@@ -28,6 +29,8 @@ The circled regions indicate the ranges recommended by:
 * The Specialty Coffee Association SCA (green bar)
 * Colonna-Dashwood & Hendon (2015) [Water for Coffee](https://www.amazon.ca/Water-Coffee-Science-Story-Manual/dp/1782806083) book
 * Specialty Coffee Association of Europe (SCAE)
+
+You can find the water properties of your city on [Barista Bench](https://baristabench.com/data/espresso-water-map), which pulls water chemistry data from public utilities.
 
 To "fix" the water issue, we need to adjust our water composition to be within these regions.
 
