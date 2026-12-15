@@ -1,0 +1,177 @@
+hotel,city,country,region,two_night,basis,after,score,reviews
+Hotel Indigo Auckland,Auckland,New Zealand,Asia & Pacific,270,median,0,8.9,587
+InterContinental Grand Ankara,Ankara,Türkiye,Europe,276,sample,0,8.6,236
+Kimpton Cottonwood,Omaha,United States,North America & Caribbean,289,sample,0,9.1,364
+Kimpton Virgilio Hotel,Mexico City,Mexico,North America & Caribbean,312,sample,0,9.4,26
+InterContinental Zhengzhou,Zhengzhou,China,Asia & Pacific,342,sample,0,9.1,33
+Kimpton Las Mercedes,Santo Domingo,Dominican Republic,North America & Caribbean,351,sample,0,9.2,84
+Kimpton The Forum Hotel,Charlottesville,United States,North America & Caribbean,351,sample,0,9.4,330
+Kimpton Claret Hotel,Denver,United States,North America & Caribbean,374,median,0,8.1,53
+Kimpton Sylvan Hotel,Atlanta,United States,North America & Caribbean,378,median,0,8.7,179
+Kimpton Atlântico Algarve,Albufeira,Portugal,Europe,396,median,0,9.3,43
+InterContinental Pattaya Resort,Pattaya,Thailand,Asia & Pacific,400,typical,0,8.9,541
+InterContinental Halong Bay Resort,Ha Long,Vietnam,Asia & Pacific,410,sample,0,,
+Kimpton BEM Budapest,Budapest,Hungary,Europe,414,sample,0,,
+Virgin Hotels New Orleans,New Orleans,United States,North America & Caribbean,450,median,0,9.0,1183
+Hotel NH Collection Helsinki Grand Hansa,Helsinki,Finland,Europe,459,sample,0,9.3,2517
+Omni Homestead Resort,Hot Springs,United States,North America & Caribbean,473,sample,0,8.0,303
+Omni Oklahoma City Hotel,Oklahoma City,United States,North America & Caribbean,481,sample,0,9.0,1240
+Omni Tucson National Resort,Tucson,United States,North America & Caribbean,486,median,0,8.7,221
+InterContinental Malta,St. Julian's,Malta,Europe,488,typical,0,8.8,2167
+Kimpton Shane Hotel,Atlanta,United States,North America & Caribbean,494,median,0,8.8,333
+InterContinental San Antonio Riverwalk,San Antonio,United States,North America & Caribbean,500,median,0,9.2,230
+InterContinental Indianapolis,Indianapolis,United States,North America & Caribbean,509,sample,9,,
+Virgin Hotels Nashville,Nashville,United States,North America & Caribbean,524,median,24,9.0,1256
+InterContinental São Paulo,São Paulo,Brazil,Central & South America,526,typical,26,8.4,106
+Omni Mount Washington Resort,Bretton Woods,United States,North America & Caribbean,528,sample,28,8.4,780
+Omni Bedford Springs Resort & Spa,Bedford,United States,North America & Caribbean,529,sample,29,8.7,201
+Kimpton Maa-Lai Bangkok,Bangkok,Thailand,Asia & Pacific,536,median,36,9.5,1068
+Kimpton Armory Hotel Bozeman,Bozeman,United States,North America & Caribbean,538,sample,38,8.6,333
+InterContinental Presidente Monterrey,San Pedro Garza García,Mexico,North America & Caribbean,548,sample,48,8.9,72
+InterContinental Residences Dubai Business Bay,Dubai,United Arab Emirates,Middle East & Africa,550,median,50,,
+InterContinental Cartagena De Indias,Cartagena,Colombia,Central & South America,556,median,56,8.9,1068
+Omni Hilton Head Oceanfront Resort,Hilton Head Island,United States,North America & Caribbean,560,sample,60,8.5,743
+"Yours Truly DC, Vignette Collection",Washington,United States,North America & Caribbean,562,median,62,8.3,2297
+Kimpton Main Frankfurt,Frankfurt,Germany,Europe,562,sample,62,,
+"Convent Square Lisbon, Vignette Collection",Lisbon,Portugal,Europe,570,median,70,9.2,159
+Kimpton Cardinal Hotel,Winston-Salem,United States,North America & Caribbean,572,typical,72,8.5,290
+Kimpton Margot Sydney,Sydney,Australia,Asia & Pacific,590,median,90,8.9,1377
+InterContinental Buckhead Atlanta,Atlanta,United States,North America & Caribbean,592,median,92,9.0,641
+InterContinental Crete,Agios Nikolaos,Greece,Europe,616,median,116,,
+InterContinental Singapore Robertson Quay,Singapore,Singapore,Asia & Pacific,618,median,118,9.0,629
+Pendry Chicago,Chicago,United States,North America & Caribbean,632,median,132,8.8,1162
+InterContinental Auckland,Auckland,New Zealand,Asia & Pacific,634,median,134,9.1,482
+Kimpton Hotel Vintage Portland,Portland,United States,North America & Caribbean,638,median,138,9.0,335
+Kimpton Hotel Fontenot,New Orleans,United States,North America & Caribbean,644,median,144,8.9,414
+Athenaeum InterContinental,Athens,Greece,Europe,650,sample,150,8.5,938
+Omni Parker House,Boston,United States,North America & Caribbean,662,median,162,8.2,3358
+Kimpton Taconic Hotel,Manchester,United States,North America & Caribbean,664,typical,164,8.8,218
+Virgin Hotels Dallas,Dallas,United States,North America & Caribbean,664,median,164,9.0,756
+Anantara The Marker Hotel Dublin,Dublin,Ireland,Europe,664,median,164,,
+Kimpton Pittman Hotel – Downtown Dallas,Dallas,United States,North America & Caribbean,665,sample,165,8.7,353
+NH Collection Copenhagen,Copenhagen,Denmark,Europe,666,median,166,9.2,9272
+Kimpton Hotel Monaco Salt Lake City,Salt Lake City,United States,North America & Caribbean,668,typical,168,8.4,277
+"Moire Hoi An, Vignette Collection",Hoi An,Vietnam,Asia & Pacific,679,sample,179,9.8,124
+InterContinental Presidente Cozumel Resort & Spa,Cozumel,Mexico,North America & Caribbean,683,sample,183,9.2,1127
+InterContinental Miami,Miami,United States,North America & Caribbean,684,median,184,8.8,2805
+Omni Hotel At The Battery Atlanta,Atlanta,United States,North America & Caribbean,686,median,186,9.2,828
+InterContinental Sydney,Sydney,Australia,Asia & Pacific,686,median,186,9.3,181
+Anantara Chiang Mai Resort,Chiang Mai,Thailand,Asia & Pacific,686,typical,186,9.3,253
+Kimpton Los Monteros Marbella,Marbella,Spain,Europe,688,median,188,,
+Kimpton Qiantan Shanghai,Shanghai,China,Asia & Pacific,694,median,194,9.4,26
+Kimpton Journeyman Hotel,Milwaukee,United States,North America & Caribbean,698,typical,198,8.8,250
+InterContinental Porto-Palacio das Cardosas,Porto,Portugal,Europe,700,median,200,8.6,471
+InterContinental Seattle Bellevue,Bellevue,United States,North America & Caribbean,702,median,202,8.8,90
+"Dinso Resort & Villas Phuket, Vignette Collection",Patong,Thailand,Asia & Pacific,704,sample,204,8.9,2171
+Kimpton Brice Hotel,Savannah,United States,North America & Caribbean,708,median,208,7.9,1530
+Anantara Lawana Koh Samui Resort,Koh Samui,Thailand,Asia & Pacific,712,median,212,,
+Anantara Rasananda Koh Phangan Villas,Koh Phangan,Thailand,Asia & Pacific,712,typical,212,9.4,450
+Anantara Plaza Nice Hotel,Nice,France,Europe,716,sample,216,9.2,295
+Kimpton Tryon Park,Charlotte,United States,North America & Caribbean,730,typical,230,9.0,553
+InterContinental Marseille - Hotel Dieu,Marseille,France,Europe,730,typical,230,8.8,128
+InterContinental Lisbon,Lisbon,Portugal,Europe,736,median,236,8.8,709
+Pan Pacific Orchard,Singapore,Singapore,Asia & Pacific,743,sample,243,8.8,3921
+Omni Orlando at Championsgate,Championsgate,United States,North America & Caribbean,750,sample,250,9.0,706
+InterContinental Grand Seoul Parnas,Gangnam-Gu,South Korea,Asia & Pacific,752,sample,252,9.1,989
+Anantara New York Palace Budapest,Budapest,Hungary,Europe,754,median,254,9.3,5529
+InterContinental Chantilly Chateau Mont Royal,La Chapelle-En-Serval,France,Europe,770,typical,270,8.5,726
+Pan Pacific Singapore,Singapore,Singapore,Asia & Pacific,772,median,272,8.9,6804
+InterContinental Lyon - Hotel Dieu,Lyon,France,Europe,775,sample,275,9.5,125
+Omni Boston Hotel at the Seaport,Boston,United States,North America & Caribbean,776,median,276,8.7,4060
+Kimpton Shinjuku Tokyo,Tokyo,Japan,Asia & Pacific,776,median,276,8.9,317
+Anantara Grand Hotel Krasnapolsky Amsterdam,Amsterdam,Netherlands,Europe,778,median,278,8.9,8793
+InterContinental Bordeaux - Le Grand Hotel,Bordeaux,France,Europe,816,typical,316,8.7,1048
+Kimpton Palladian Hotel,Seattle,United States,North America & Caribbean,818,median,318,8.1,417
+Kimpton Santo San Antonio - Riverwalk,San Antonio,United States,North America & Caribbean,826,sample,326,,
+Kimpton Grand Roatan Resort And Spa,Roatan,Honduras,Central & South America,851,sample,351,9.1,162
+Kimpton Kitalay Samui,Koh Samui,Thailand,Asia & Pacific,862,median,362,9.3,749
+InterContinental Madrid,Madrid,Spain,Europe,866,median,366,9.1,421
+InterContinental Phuket Resort,Kamala,Thailand,Asia & Pacific,872,typical,372,9.1,1549
+Kimpton Blythswood Square Hotel,Glasgow,United Kingdom,Europe,874,typical,374,8.9,2357
+Omni Amelia Island Resort,Fernandina Beach,United States,North America & Caribbean,879,sample,379,8.4,755
+InterContinental Dublin,Dublin,Ireland,Europe,882,median,382,9.0,1538
+Pendry Washington DC,Washington,United States,North America & Caribbean,897,sample,397,9.0,411
+Kimpton KAFD Riyadh,Riyadh,Saudi Arabia,Middle East & Africa,902,sample,402,,
+"Casa da Companhia Hotel & Spa, Vignette Collection",Porto,Portugal,Europe,908,median,408,9.5,1332
+InterContinental David Tel Aviv,Tel Aviv,Israel,Middle East & Africa,914,sample,414,8.1,910
+InterContinental Los Angeles Downtown,Los Angeles,United States,North America & Caribbean,918,median,418,8.7,2692
+Kimpton Vividora Hotel,Barcelona,Spain,Europe,928,median,428,8.8,1060
+Kimpton Sawyer Hotel,Sacramento,United States,North America & Caribbean,946,typical,446,8.7,640
+Kimpton Fitzroy London,London,United Kingdom,Europe,946,median,446,8.8,2057
+Tivoli Doelen Amsterdam Hotel,Amsterdam,Netherlands,Europe,950,median,450,8.8,2111
+Kimpton Marlowe Hotel,Cambridge,United States,North America & Caribbean,958,typical,458,8.6,317
+InterContinental Osaka,Osaka,Japan,Asia & Pacific,958,median,458,9.2,909
+Kimpton De Witt Amsterdam,Amsterdam,Netherlands,Europe,972,median,472,8.7,3096
+InterContinental Dominica Cabrits Resort & Spa,Portsmouth,Dominica,North America & Caribbean,989,sample,489,,
+InterContinental Barcelona,Barcelona,Spain,Europe,990,median,490,8.9,2689
+Pendry San Diego,San Diego,United States,North America & Caribbean,992,median,492,9.0,581
+The Strings by InterContinental Tokyo,Tokyo,Japan,Asia & Pacific,994,median,494,9.0,356
+Virgin Hotels Edinburgh,Edinburgh,United Kingdom,Europe,998,median,498,9.0,7489
+InterContinental New York Barclay,New York,United States,North America & Caribbean,1000,median,500,8.0,2227
+Pendry Park City,Park City,United States,North America & Caribbean,1028,median,528,9.3,166
+Kimpton Mas Olas Resort and Spa,El Pescadero,Mexico,North America & Caribbean,1029,sample,529,,
+Pendry Newport Beach,Newport Beach,United States,North America & Caribbean,1030,median,530,8.4,187
+Virgin Hotels New York City,New York,United States,North America & Caribbean,1040,median,540,8.3,2638
+Kimpton EPIC Hotel,Miami,United States,North America & Caribbean,1046,median,546,8.5,2634
+Regent Hong Kong,Kowloon,Hong Kong,Asia & Pacific,1062,median,562,9.6,421
+Tivoli Avenida Liberdade Lisboa,Lisbon,Portugal,Europe,1066,median,566,8.8,1575
+Kimpton Vero Beach Hotel & Spa,Vero Beach,United States,North America & Caribbean,1118,typical,618,8.9,205
+Anantara Palais Hansen Vienna Hotel,Vienna,Austria,Europe,1122,median,622,9.4,479
+Pendry Baltimore,Baltimore,United States,North America & Caribbean,1136,median,636,9.2,463
+InterContinental Edinburgh The George,Edinburgh,United Kingdom,Europe,1148,median,648,8.3,1576
+Kimpton St Honore Paris,Paris,France,Europe,1160,median,660,9.2,113
+"Six Senses Southern Dunes, The Red Sea",Umluj,Saudi Arabia,Middle East & Africa,1162,typical,662,,
+InterContinental New York Times Square,New York,United States,North America & Caribbean,1220,typical,720,,
+Kimpton Charlotte Square,Edinburgh,United Kingdom,Europe,1240,median,740,8.8,2415
+Kimpton Gray Hotel,Chicago,United States,North America & Caribbean,1254,median,754,8.9,213
+Omni Scottsdale Resort & Spa at Montelucia,Scottsdale,United States,North America & Caribbean,1276,median,776,9.1,471
+InterContinental Washington D.C. - The Wharf,Washington,United States,North America & Caribbean,1304,median,804,9.0,787
+InterContinental Amstel Amsterdam,Amsterdam,Netherlands,Europe,1356,median,856,8.8,312
+InterContinental Paris le Grand,Paris,France,Europe,1362,median,862,8.6,3706
+Hotel Indigo Grand Cayman,Cayman Islands,Cayman Islands,North America & Caribbean,1392,median,892,9.7,239
+InterContinental London Park Lane,London,United Kingdom,Europe,1400,median,900,8.4,673
+Kimpton Aysla Mallorca,Calvia,Spain,Europe,1400,median,900,9.1,136
+Regent Bali Canggu,Canggu,Indonesia,Asia & Pacific,1422,typical,922,,
+Willard InterContinental Washington,Washington,United States,North America & Caribbean,1440,median,940,8.9,491
+InterContinental San Diego,San Diego,United States,North America & Caribbean,1452,median,952,8.2,501
+Montage Palmetto Bluff,Bluffton,United States,North America & Caribbean,1488,sample,988,9.2,251
+Six Senses Fort Barwara,Chauth Ka Barwara,India,Asia & Pacific,1492,typical,992,9.3,120
+Kimpton La Peer West Hollywood,West Hollywood,United States,North America & Caribbean,1522,median,1022,8.0,162
+Six Senses Kaplankaya,Milas,Türkiye,Europe,1526,typical,1026,9.2,196
+Pendry Natirar,Peapack,United States,North America & Caribbean,1596,sample,1096,,
+"Bellustar Tokyo, a Pan Pacific Hotel",Tokyo,Japan,Asia & Pacific,1598,median,1098,,
+Kimpton Canary Hotel,Santa Barbara,United States,North America & Caribbean,1644,median,1144,8.1,174
+Regent Phu Quoc,Phu Quoc,Vietnam,Asia & Pacific,1659,sample,1159,,
+InterContinental Rome Ambasciatori Palace,Rome,Italy,Europe,1692,median,1192,9.2,304
+Anantara Layan Phuket Resort & Layan Residences,Thalang,Thailand,Asia & Pacific,1708,sample,1208,,
+Six Senses Crans-Montana,Crans-Montana,Switzerland,Europe,1730,typical,1230,9.3,240
+Six Senses Con Dao,Ho Chi Minh City,Vietnam,Asia & Pacific,1732,typical,1232,,
+Six Senses Krabey Island,Prey Nob,Cambodia,Asia & Pacific,1746,typical,1246,,
+Six Senses Kyoto,Kyoto,Japan,Asia & Pacific,1904,median,1404,9.0,102
+Six Senses London,London,United Kingdom,Europe,1924,typical,1424,,
+Six Senses Ninh Van Bay,Ninh Hoa,Vietnam,Asia & Pacific,2096,typical,1596,9.3,151
+Anantara Palazzo Naiadi Rome Hotel,Rome,Italy,Europe,2202,median,1702,9.0,691
+Six Senses Bali,Pecatu,Indonesia,Asia & Pacific,2270,median,1770,,
+"Carlton Cannes, a Regent Hotel",Cannes,France,Europe,2298,median,1798,9.4,633
+Six Senses Kanuhura,Kanuhura,Maldives,Asia & Pacific,2300,typical,1800,,
+Six Senses La Sagesse Grenada,St. David,Grenada,North America & Caribbean,2310,sample,1810,,
+Montage Deer Valley,Park City,United States,North America & Caribbean,2360,median,1860,,
+Montage Healdsburg,Healdsburg,United States,North America & Caribbean,2392,median,1892,9.7,127
+Six Senses Douro Valley,Samodães,Portugal,Europe,2462,typical,1962,9.6,84
+Six Senses Vana - A Wellness Retreat,Dehradun,India,Asia & Pacific,2546,typical,2046,,
+InterContinental Bora Bora Resort and Thalasso Spa,Bora Bora,French Polynesia,Asia & Pacific,2650,median,2150,9.2,253
+Pendry Manhattan West,New York,United States,North America & Caribbean,2760,median,2260,9.8,332
+Six Senses Fiji,Malolo Island,Fiji,Asia & Pacific,2884,typical,2384,9.2,154
+InterContinental Maldives Maamunagau Resort,Maamunagau Island,Maldives,Asia & Pacific,2890,typical,2390,,
+Six Senses Rome,Rome,Italy,Europe,3110,median,2610,9.1,194
+Six Senses Zil Pasyon Seychelles,Felicite Island,Seychelles,Middle East & Africa,3267,sample,2767,9.2,135
+Kimpton Seafire Resort + Spa,Seven Mile Beach,Cayman Islands,North America & Caribbean,3292,median,2792,9.5,142
+Montage Big Sky,Big Sky,United States,North America & Caribbean,3480,sample,2980,9.1,116
+Regent Santa Monica Beach,Santa Monica,United States,North America & Caribbean,3802,median,3302,9.8,55
+Montage Los Cabos,Cabo San Lucas,Mexico,North America & Caribbean,4208,median,3708,9.6,89
+Naladhu Private Island Maldives,Male,Maldives,Asia & Pacific,4630,sample,4130,9.6,46
+Six Senses Laamu,Olhuveli,Maldives,Asia & Pacific,6294,sample,5794,9.6,87
+Montage Laguna Beach,Laguna Beach,United States,North America & Caribbean,7343,sample,6843,9.1,210
+Regent Berlin,Berlin,Germany,Europe,,,,9.7,100
+Anantara Convento di Amalfi Grand Hotel,Amalfi,Italy,Europe,,,,9.4,483
+Six Senses Ibiza,Sant Joan De Labritja,Spain,Europe,,,,9.0,301
