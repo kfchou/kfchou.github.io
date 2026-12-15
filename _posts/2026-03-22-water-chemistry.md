@@ -10,7 +10,7 @@ TL;DR: Boston's tap water is too soft for making high quality coffee (wrt aroma 
 ## Introduction
 To ensure their products have a consistent flavor world-wide, Coca Cola famously re-mineralizes distilled water in their plants across the world.
 
-It's the same for coffee. The chemistry behind water is complex, and still not fully understood. Colonna-Dashwood & Hendon's [Water for Coffee](https://www.amazon.ca/Water-Coffee-Science-Story-Manual/dp/1782806083) (2015) takes a deep dive into this topic. To make this more approachable, [Third Wave Water](https://thirdwavewater.com/) has built a whole business to help you achieve a desired mineral composition specifically for various types of coffee -- simply add their mineral packs to distilled water.
+It's the same for coffee. The chemistry behind water is complex, and still not fully understood. Colonna-Dashwood & Hendon's [Water for Coffee](https://www.amazon.ca/Water-Coffee-Science-Story-Manual/dp/1782806083) (2015) takes a deep dive into this topic. To make this more approachable, [Third Wave Water](https://thirdwavewater.com/) and [Lotus](https://lotuscoffeeproducts.com/) have built whole businesss to help you achieve a desired mineral composition specifically for various types of coffee -- simply add their mineral packs to distilled water.
 
 Various recipes talk about adjusting the total hardness (ppm $$CaCO_3$$) and alkalinity (ppm $$CaCO_3$$) by focusing on the content of calcium and magnesium. The [Coffee ad Astra Blog](https://coffeeadastra.com/2018/12/16/water-for-coffee-extraction/) summarized this well into a beautiful figure:
 
@@ -30,9 +30,10 @@ The circled regions indicate the ranges recommended by:
 * Colonna-Dashwood & Hendon (2015) [Water for Coffee](https://www.amazon.ca/Water-Coffee-Science-Story-Manual/dp/1782806083) book
 * Specialty Coffee Association of Europe (SCAE)
 
+To "fix" the water issue, we need to adjust our water composition to be within these regions.
+
 You can find the water properties of your city on [Barista Bench](https://baristabench.com/data/espresso-water-map), which pulls water chemistry data from public utilities. You can mostly ignore pH in the tables, since it matters much less than alkalinity.
 
-To "fix" the water issue, we need to adjust our water composition to be within these regions.
 
 ## Brief Chemistry Overview
 
@@ -43,9 +44,11 @@ Total hardness in Figure 1 is synonymous with General Hardness (GH), which measu
 * Other experiments are mixed: Seven Miles [found](https://www.sevenmiles.com.au/editorial/the-science-of-perfect-water-for-coffee/) that harder water extracts more flavor in espresso, but [a 2024 study](https://doaj.org/article/32b12f7ec2a54c689511ea241d4a4a37) found little effect on acids at normal mineral levels, and [2026 taste tests](https://doi.org/10.1111/1750-3841.71434) found that alkalinity mattered far more than hardness
 
 ### Alkalinity
-Alkalinity and Carbonate Hardness (KH) are synonymous in this context. While Alkalinity measures all buffers (borates, phosphates, etc), city water's alkalinity comes mostly from bicarbonates. KH acts as a buffer:
+Alkalinity and Carbonate Hardness (KH) are synonymous in this context. KH acts as a buffer:
 * If KH is too high, it will soak up the bright, aromatic acids, resulting in a flat, dull cup.
 * If KH is too low, the high acidity from coffee will taste metallic or sour.
+
+While Alkalinity measures all buffers (borates, phosphates, etc), city water's alkalinity comes mostly from bicarbonates.
 
 ### pH
 pH and alkalinity are two distinct measures, and pH has little practical effect on the brew compared to alkalinity. This can be confusing at first, since we commonly associate high alkalinity with high pH. This association is directionally correct, but alkalinity and pH act on two different axes.
@@ -72,7 +75,7 @@ Flat whites are my preferred drink, and I would like the delicate flavors of the
 2. Added flavor of milk protein and fats
 3. Dilution
 
-The water composition should contain minimal buffers and extract more aromatic compounds than other brew methods, which translates to a **low KH and high GH**.
+We can theoretically adjust the water chemistry to reduce the buffering effect; the water composition should contain minimal buffers and extract more aromatic compounds than other brew methods, which translates to a **low KH and high GH**.
 
 ### Target GH and KH Ratios
 High GH (>50 ppm) helps with a more intense extraction. Additionally, higher amount of magnesium will help with the extraction of the bright acids (see TWW Espresso in figure above). A [study by Seven Miles Coffee Roasters and the UNSW](https://www.sevenmiles.com.au/editorial/the-science-of-perfect-water-for-coffee/) recommends a GH of **50-80 ppm** for espresso: flavor extraction rises more slowly past 60 ppm, and they found no further flavor benefit beyond 90 ppm. Harder water also [builds up limescale and flattens the coffee's acidity](https://water.viomi.com/blogs/hydration-lab/water-quality-for-coffee-brewing-guide).
